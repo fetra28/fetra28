@@ -1,9 +1,15 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="dark.svg">
-  <img src="light.svg" width="640" alt="Ferdhyan Dwi Rangga Saputra, Full Stack Developer in Indonesia. Web: Laravel, React, TypeScript. Other: Python, Rust. Project: RefTune 0.9.0 beta. Website: ferdhyansaputra.my.id">
-</picture>
+<img src="banner.svg" width="100%" alt="Ferdhyan Saputra, Full Stack Developer in Banjarmasin, Indonesia. Building web apps with Laravel and React.">
 
-I'm Ferdhyan, a full stack developer with a degree in Informatics Engineering. I build web applications with Laravel and React. Right now I'm working on RefTune, a desktop music player written in Rust.
+<p align="center">
+  I'm Ferdhyan, a full stack developer with a degree in Informatics Engineering. I build web applications with Laravel and React.<br>
+  Right now I'm working on <a href="https://github.com/fetra28/RefTune">RefTune</a>, a desktop music player written in Rust.
+</p>
+
+<p align="center">
+  <a href="https://ferdhyansaputra.my.id"><img src="https://img.shields.io/badge/Website-ferdhyansaputra.my.id-8f4300?logo=googlechrome&logoColor=white" alt="Website: ferdhyansaputra.my.id"></a>
+  <a href="https://www.instagram.com/ferdhyans28/"><img src="https://img.shields.io/badge/Instagram-@ferdhyans28-C13584?logo=instagram&logoColor=white" alt="Instagram: @ferdhyans28"></a>
+  <a href="mailto:yanferdi28@gmail.com"><img src="https://img.shields.io/badge/Email-yanferdi28@gmail.com-8f4300?logo=gmail&logoColor=white" alt="Email: yanferdi28@gmail.com"></a>
+</p>
 
 ## Projects
 
@@ -59,7 +65,3 @@ I'm Ferdhyan, a full stack developer with a degree in Informatics Engineering. I
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-
-## Contact
-
-[ferdhyansaputra.my.id](https://ferdhyansaputra.my.id) or [yanferdi28@gmail.com](mailto:yanferdi28@gmail.com)

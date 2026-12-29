@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 846 220" role="img" aria-labelledby="t">
+  <title id="t">Ferdhyan Saputra, Full Stack Developer in Banjarmasin, Indonesia</title>
+  <style>
+    text { font: 700 16px "Segoe UI", -apple-system, "Helvetica Neue", Arial, sans-serif; fill: #f7efe6 }
+    .a { fill: #f2a65a }
+  </style>
+  <defs>
+    <linearGradient id="bg"><stop stop-color="#17110c"/><stop offset="1" stop-color="#33200f"/></linearGradient>
+    <pattern id="blok" width="18" height="18" patternUnits="userSpaceOnUse"><rect width="16" height="16" fill="#f2a65a"/></pattern>
+  </defs>
+  <rect width="846" height="220" fill="url(#bg)"/>
+  <path transform="translate(620 22) scale(1.3)" fill="url(#blok)" opacity=".45" d="M0 0h125v35H35v37h54v35H35v90H0z"/>
+  <text class="a" x="42" y="52" style="font-size:14px;letter-spacing:3px">BANJARMASIN, INDONESIA</text>
+  <text x="40" y="104" style="font-size:46px;letter-spacing:1.5px">FERDHYAN SAPUTRA</text>
+  <text class="a" x="42" y="140" style="font-size:18px;letter-spacing:2px">FULL STACK DEVELOPER</text>
+  <text x="42" y="170" style="font-weight:400">Building web apps with <tspan font-weight="700">Laravel &amp; React</tspan></text>
+  <text x="804" y="192" text-anchor="end" style="font-size:13px">github.com/fetra28</text>
+</svg>
