@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 268" role="img" aria-labelledby="t">
-  <title id="t">Kartu profil fetra28: Ferdhyan Dwi Rangga Saputra, Full Stack Developer</title>
+  <title id="t">fetra28 profile card: Ferdhyan Dwi Rangga Saputra, Full Stack Developer</title>
   <style>
     text { font: 16px ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", Menlo, monospace; fill: #e6edf3 }
     .a { fill: #f2a65a; font-weight: 700 }
@@ -11,11 +11,11 @@
   <path fill="url(#blok)" d="M28 36h125v35H63v37h54v35H63v90H28z"/>
   <text x="186" y="49"><tspan class="a">fetra28</tspan>@github</text>
   <path stroke="#e6edf3" stroke-opacity=".4" d="M186 62.5h343"/>
-  <text class="a" x="186" y="86">Nama</text><text x="270" y="86">Ferdhyan Dwi Rangga Saputra</text>
-  <text class="a" x="186" y="110">Peran</text><text x="270" y="110">Full Stack Developer</text>
-  <text class="a" x="186" y="134">Lokasi</text><text x="270" y="134">Indonesia</text>
+  <text class="a" x="186" y="86">Name</text><text x="270" y="86">Ferdhyan Dwi Rangga Saputra</text>
+  <text class="a" x="186" y="110">Role</text><text x="270" y="110">Full Stack Developer</text>
+  <text class="a" x="186" y="134">Location</text><text x="270" y="134">Indonesia</text>
   <text class="a" x="186" y="158">Web</text><text x="270" y="158">Laravel, React, TypeScript</text>
-  <text class="a" x="186" y="182">Lainnya</text><text x="270" y="182">Python, Rust</text>
-  <text class="a" x="186" y="206">Proyek</text><text x="270" y="206">RefTune 0.9.0 beta</text>
-  <text class="a" x="186" y="230">Situs</text><text x="270" y="230">ferdhyansaputra.my.id</text>
+  <text class="a" x="186" y="182">Other</text><text x="270" y="182">Python, Rust</text>
+  <text class="a" x="186" y="206">Project</text><text x="270" y="206">RefTune 0.9.0 beta</text>
+  <text class="a" x="186" y="230">Website</text><text x="270" y="230">ferdhyansaputra.my.id</text>
 </svg>
